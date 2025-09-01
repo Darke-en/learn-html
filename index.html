@@ -6,77 +6,90 @@
     <meta name="keywords" content="html, css, course, tags, home work">
     <meta name="description" content="здесь жЫвет ПажЫляка">
     <title>Home work</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <img src="img/me.jpeg" alt="Фото" width="200px" style="border-radius: 10px;">
-    <h1>Denis Diablo</h1>
-    <p><strong><em>Я Lorem ipsum dolor sit amet.</em></strong></p>
+    <div class="content">
+        <div class="info">
+            <img class="avatar" src="img/me.jpeg" alt="Фото">
 
-    <h4>
-        Список социальных сетей: 
-    </h4>
-    <a href="https://www.instagram.com/darke_en/" target="_blank">Instagram</a>
-    |
-    <a href="https://t.me/Darke_en" target="_blank">Telegram</a>
-    |
-    <a href="https://t.me/Darke_en" target="_blank">Youtube</a>
+            <div class="info-text">
+                <h1>Denis Diablo</h1>
+                <p><strong><em>Я Lorem ipsum dolor sit amet.</em></strong></p>
 
-    <h2>Мои хобби</h2>
-
-    <ol>
-      <li>Путешествие</li>
-      <li>Блогинг</li>
-      <li>Горные лыжи</li>
-      <li>ММА</li>
-    </ol>
-
-    <h2>Опыт работы</h2>
-
-    <table>
-        <thead>
-            <tr>
-                <th>Название</th>
-                <th>Должность</th>
-                <th>Год</th>
-            </tr>
-        </thead>
-        <tbody>
-            <tr>
-                <td>Рандеву</td>
-                <td>Продавец обуви</td>
-                <td>2017 - 2018</td>
-            </tr>
-            <tr>
-                <td>Каменьщик</td>
-                <td>Кидал камни</td>
-                <td>2018 - 2019</td>
-            </tr>
-            <tr>
-                <td>BSW</td>
-                <td>Frontend</td>
-                <td>2025 - по н.вр.</td>
-            </tr>
-        </tbody>
-    </table>
-
-    <h2>Связаться со мной</h2>
-
-    <form>
-        <div>
-            <label for="name">Ваше имя: </label>
-            <input type="text" id="name" placeholder="Введите имя">
+                <h4>
+                    Список социальных сетей: 
+                </h4>
+                <a href="https://www.instagram.com/darke_en/" target="_blank">Instagram</a>
+                |
+                <a href="https://t.me/Darke_en" target="_blank">Telegram</a>
+                |
+                <a href="https://t.me/Darke_en" target="_blank">Youtube</a>
+            </div>
         </div>
-        <div>
-            <label for="email">Ваш email: </label>
-            <input type="email" id="email" placeholder="Введите email">
+        <div class="card hobby">
+            <h2>Мои хобби</h2>
+
+            <ol>
+                <li>Путешествие</li>
+                <li>Блогинг</li>
+                <li>Горные лыжи</li>
+                <li>ММА</li>
+            </ol>
         </div>
-        <div>
-            <label for="message">Ваше сообщение</label>
-            <br>
-            <textarea id="message" cols="20"
-            rows="5" placeholder="Введите сообщение..."></textarea>
+
+        <div class="card xp">
+            <h2>Опыт работы</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Название</th>
+                        <th>Должность</th>
+                        <th>Год</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Рандеву</td>
+                        <td>Продавец обуви</td>
+                        <td>2017 - 2018</td>
+                    </tr>
+                    <tr>
+                        <td>Каменьщик</td>
+                        <td>Кидал камни</td>
+                        <td>2018 - 2019</td>
+                    </tr>
+                    <tr>
+                        <td>BSW</td>
+                        <td>Frontend</td>
+                        <td>2025 - по н.вр.</td>
+                    </tr>
+                </tbody>
+            </table>
         </div>
-        <button type="submit">Отправить</button>
-    </form>
+
+        
+
+        <form class="form">
+            <h2>Связаться со мной</h2>
+            <div class="form-wrapper">
+                <div class="form-group">
+                    <label for="name">Ваше имя: </label>
+                    <input type="text" id="name" placeholder="Введите имя">
+                </div>
+                <div class="form-group">
+                    <label for="email">Ваш email: </label>
+                    <input type="email" id="email" placeholder="Введите email">
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="message">Ваше сообщение</label>
+                <textarea id="message" cols="20"
+                rows="5" placeholder="Введите сообщение..."></textarea>
+            </div>
+            <button class="btn" type="submit">Отправить</button>
+        </form>
+    </div>
 </body>
 </html>
